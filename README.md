@@ -98,7 +98,7 @@ everything else is presentation.
 ```bash
 git clone https://github.com/<you>/shadowstatic.git
 cd shadowstatic
-python3 analyzer.py --help
+python3 analyzer.py -h
 ```
 
 ## Usage
