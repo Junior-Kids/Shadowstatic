@@ -1,0 +1,507 @@
+{
+  "meta": {
+    "name": "local-malware-signatures",
+    "version": "2.0.0",
+    "updated": "2026-11-30",
+    "schema": "rules-v2"
+  },
+  "scoring": {
+    "suspicious_threshold": 30,
+    "malicious_threshold": 50,
+    "critical_threshold": 80,
+    "max_score": 100
+  },
+  "hashes": {
+    "entries": [
+      {
+        "sha256": "4dabd5324d175027234da030fc3cff0996698c9498550ce9b556804adf81b1ce",
+        "md5": "2b623814080649c82c178de23c06e8c3",
+        "family": "local_corpus",
+        "category": "unknown",
+        "severity": "high",
+        "source": "local_import",
+        "first_seen": "2026-12-02",
+        "added": "2026-12-02",
+        "notes": "Imported from ransomware.py"
+      },
+      {
+        "sha256": "cf19506e94338bc53a6dcd855c3e7bca50d82854c1b863dde0d523da10ceb81e",
+        "md5": "bd25a903cf70ed3b779a657dc69ba975",
+        "family": "local_corpus",
+        "category": "unknown",
+        "severity": "high",
+        "source": "local_import",
+        "first_seen": "2026-12-02",
+        "added": "2026-12-02",
+        "notes": "Imported from ransomware.php"
+      },
+      {
+        "sha256": "92745f927a9d64ce5267f45d2e76dbb6c7a5cf8aeb3dd929d232cf366f3c6a39",
+        "md5": "c9929364b2d08ef5c1eae2e14677bbeb",
+        "family": "local_corpus",
+        "category": "unknown",
+        "severity": "high",
+        "source": "local_import",
+        "first_seen": "2026-12-02",
+        "added": "2026-12-02",
+        "notes": "Imported from ransomware.sh"
+      },
+      {
+        "sha256": "56fb2bbdc9c0a9fc503ef7175d7c1b12bb8ba7d9e1bb126bb9adc759163c3b69",
+        "md5": "054bf042e9e76fb59416565199f6b782",
+        "family": "local_corpus",
+        "category": "unknown",
+        "severity": "high",
+        "source": "local_import",
+        "first_seen": "2026-12-02",
+        "added": "2026-12-02",
+        "notes": "Imported from ransomware.ps1"
+      },
+      {
+        "sha256": "1da93b58f9d0a0189a0f5888ec4bafd00504f8334e4936d97c8a5c0606cf6007",
+        "md5": "805aa8b7a85aa9e81c43374651ed940e",
+        "family": "local_corpus",
+        "category": "unknown",
+        "severity": "high",
+        "source": "local_import",
+        "first_seen": "2026-12-02",
+        "added": "2026-12-02",
+        "notes": "Imported from ransomware.js"
+      },
+      {
+        "sha256": "a64bbdfedce75032f73a0bc166d72794aca34f06bd969a25dca5f3e58706eea6",
+        "md5": "11f90a7e9b49797228c24f6bf43cc453",
+        "family": "local_corpus",
+        "category": "unknown",
+        "severity": "high",
+        "source": "local_import",
+        "first_seen": "2026-12-02",
+        "added": "2026-12-02",
+        "notes": "Imported from ransomware.c"
+      },
+      {
+        "sha256": "eade53b1dfa939a79a1ebdaa9bcd489607868f3a1f81d1acbd9c644097ccba65",
+        "md5": "b7260d6d22f211bc34b8836ad8720955",
+        "family": "local_corpus",
+        "category": "unknown",
+        "severity": "high",
+        "source": "local_import",
+        "first_seen": "2026-12-02",
+        "added": "2026-12-02",
+        "notes": "Imported from ransomware_v2.py"
+      },
+      {
+        "sha256": "abc8eee4ed4b0bf928c717a995bd2cbea57f07ba73d18535919178d0d278af46",
+        "md5": "eac21542f8297d28a1f0f3e78b9b4d55",
+        "family": "local_corpus",
+        "category": "unknown",
+        "severity": "high",
+        "source": "local_import",
+        "first_seen": "2026-12-02",
+        "added": "2026-12-02",
+        "notes": "Imported from ransomware_v2.php"
+      },
+      {
+        "sha256": "f145d6e4edad8795f73641bdb177a1c3671ecd41e537e5b10f67945cfcdef2b9",
+        "md5": "bd583addba9e6960aec06003c7af9e3a",
+        "family": "local_corpus",
+        "category": "unknown",
+        "severity": "high",
+        "source": "local_import",
+        "first_seen": "2026-12-02",
+        "added": "2026-12-02",
+        "notes": "Imported from ransomware_v2.sh"
+      },
+      {
+        "sha256": "beddefaf05cd519bab432fb74ba092a8d9e7d32a28e871bd6e027270a98b016c",
+        "md5": "749a5cfff32cb4e3612efc6f67938480",
+        "family": "local_corpus",
+        "category": "unknown",
+        "severity": "high",
+        "source": "local_import",
+        "first_seen": "2026-12-02",
+        "added": "2026-12-02",
+        "notes": "Imported from ransomware_v2.ps1"
+      },
+      {
+        "sha256": "4887984486401197bc09326606d74ba515b93c0547a549178ed32591766dcfc5",
+        "md5": "a5ec8311681be316fdf1013c41e8522a",
+        "family": "local_corpus",
+        "category": "unknown",
+        "severity": "high",
+        "source": "local_import",
+        "first_seen": "2026-12-02",
+        "added": "2026-12-02",
+        "notes": "Imported from ransomware_v2.js"
+      },
+      {
+        "sha256": "4bd0169b9b215e2bf55e589ab9fde7899a47b09efc7add1fa160851369c0a9a3",
+        "md5": "8f4bf238fb85ab7464902db6d0504bcc",
+        "family": "local_corpus",
+        "category": "unknown",
+        "severity": "high",
+        "source": "local_import",
+        "first_seen": "2026-12-02",
+        "added": "2026-12-02",
+        "notes": "Imported from ransomware_v2.cpp"
+      }
+    ]
+  },
+  "indicators": {
+    "file_walk": {
+      "pattern": "(os\\.walk|os\\.listdir|glob\\.glob|rglob\\(|Directory\\.GetFiles|Get-ChildItem\\s+.*-Recurse|FindFirstFile|scandir)",
+      "regex": true
+    },
+    "crypto_api": {
+      "pattern": "(Fernet|Crypto\\.Cipher|AES\\.new|AesCryptoServiceProvider|CryptoStream|RSACryptoServiceProvider|openssl\\s+enc|CryptEncrypt|chacha20)",
+      "regex": true
+    },
+    "rename_ext": {
+      "pattern": "(os\\.rename|shutil\\.move|File\\.Move|Rename-Item|\\.locked|\\.encrypted|\\.crypt|\\.enc\\b)",
+      "regex": true
+    },
+    "ransom_note_text": {
+      "pattern": "(your files (have been|are) encrypted|to decrypt your files|send .{0,30}bitcoin|decryption key|pay .{0,40}(btc|bitcoin|monero)|dont try to (decrypt|recover))",
+      "regex": true
+    },
+    "btc_address": {
+      "pattern": "\\b(bc1[a-z0-9]{25,60}|[13][a-km-zA-HJ-NP-Z1-9]{25,34})\\b",
+      "regex": true
+    },
+    "delete_backups": {
+      "pattern": "(vssadmin\\s+delete\\s+shadows|wmic\\s+shadowcopy\\s+delete|wbadmin\\s+delete\\s+(catalog|backup)|bcdedit\\s+.*recoveryenabled\\s+no)",
+      "regex": true
+    },
+    "mass_delete": {
+      "pattern": "(os\\.remove|os\\.unlink|shutil\\.rmtree|Remove-Item\\s+.*-Recurse|rm\\s+-rf\\s+/(?!tmp))",
+      "regex": true
+    },
+    "clipboard_access": {
+      "pattern": "(pyperclip|win32clipboard|Clipboard\\.GetText|xclip|xsel)",
+      "regex": true
+    },
+    "av_edr_kill_list": {
+      "pattern": "(taskkill\\s+/f\\s+/im\\s+(MsMpEng|avp|avast|bdagent)|Stop-Service\\s+.*(Defender|Avast|Kaspersky)|net\\s+stop\\s+WinDefend)",
+      "regex": true
+    }
+  },
+  "rules": [
+    {
+      "id": "RS-001",
+      "name": "bash_dev_tcp_reverse_shell",
+      "category": "reverse_shell",
+      "type": "string",
+      "pattern": "bash\\s+-i\\s+>&\\s*/dev/tcp/",
+      "regex": true,
+      "weight": 40
+    },
+    {
+      "id": "RS-002",
+      "name": "netcat_exec_shell",
+      "category": "reverse_shell",
+      "type": "string",
+      "pattern": "\\bnc(at)?\\b.*\\s-e\\s+/bin/(ba)?sh",
+      "regex": true,
+      "weight": 40
+    },
+    {
+      "id": "RS-003",
+      "name": "python_socket_pty_spawn",
+      "category": "reverse_shell",
+      "type": "string",
+      "pattern": "(socket\\.socket\\(.*\\).*dup2|pty\\.spawn\\(\\s*['\"]/bin/(ba)?sh)",
+      "regex": true,
+      "weight": 35
+    },
+    {
+      "id": "RS-004",
+      "name": "php_fsockopen_exec",
+      "category": "reverse_shell",
+      "type": "string",
+      "pattern": "fsockopen\\(.*\\).*(exec|shell_exec|proc_open|popen)",
+      "regex": true,
+      "weight": 35
+    },
+    {
+      "id": "RS-005",
+      "name": "mkfifo_pipe_shell",
+      "category": "reverse_shell",
+      "type": "string",
+      "pattern": "mkfifo\\s+/tmp/\\w+.*\\|\\s*(ba)?sh",
+      "regex": true,
+      "weight": 35
+    },
+    {
+      "id": "RS-006",
+      "name": "powershell_tcpclient",
+      "category": "reverse_shell",
+      "type": "string",
+      "pattern": "New-Object\\s+System\\.Net\\.Sockets\\.TCPClient",
+      "regex": true,
+      "weight": 35
+    },
+    {
+      "id": "WS-001",
+      "name": "php_eval_request_var",
+      "category": "webshell",
+      "type": "string",
+      "pattern": "eval\\s*\\(\\s*\\$_(POST|GET|REQUEST|COOKIE)",
+      "regex": true,
+      "weight": 50
+    },
+    {
+      "id": "WS-002",
+      "name": "php_system_request_var",
+      "category": "webshell",
+      "type": "string",
+      "pattern": "(system|passthru|shell_exec|exec|popen)\\s*\\(\\s*\\$_(GET|POST|REQUEST|COOKIE)",
+      "regex": true,
+      "weight": 50
+    },
+    {
+      "id": "WS-004",
+      "name": "php_decode_chain_eval",
+      "category": "webshell",
+      "type": "string",
+      "pattern": "eval\\s*\\(\\s*(gzinflate|gzuncompress|str_rot13)?\\s*\\(?\\s*base64_decode",
+      "regex": true,
+      "weight": 45
+    },
+    {
+      "id": "DR-001",
+      "name": "ps_iex_webclient",
+      "category": "dropper",
+      "type": "string",
+      "pattern": "(Invoke-Expression|\\bIEX\\b).*(New-Object\\s+(System\\.)?Net\\.WebClient|DownloadString)",
+      "regex": true,
+      "weight": 35
+    },
+    {
+      "id": "DR-005",
+      "name": "curl_wget_pipe_shell",
+      "category": "dropper",
+      "type": "string",
+      "pattern": "(curl|wget)\\s+.*\\|\\s*(ba|z)?sh",
+      "regex": true,
+      "weight": 35
+    },
+    {
+      "id": "CS-001",
+      "name": "read_etc_shadow",
+      "category": "credential_stealer",
+      "type": "string",
+      "pattern": "(open\\(\\s*['\"]/etc/shadow|cat\\s+/etc/shadow)",
+      "regex": true,
+      "weight": 15
+    },
+    {
+      "id": "CS-002",
+      "name": "sam_hive_dump",
+      "category": "credential_stealer",
+      "type": "string",
+      "pattern": "reg\\s+save\\s+hklm\\\\(sam|system|security)",
+      "regex": true,
+      "weight": 40
+    },
+    {
+      "id": "CS-006",
+      "name": "ssh_private_key_access",
+      "category": "credential_stealer",
+      "type": "string",
+      "pattern": "\\.ssh/(id_rsa|id_ed25519|id_ecdsa)",
+      "regex": true,
+      "weight": 10
+    },
+    {
+      "id": "PS-001",
+      "name": "crontab_injection",
+      "category": "persistence",
+      "type": "string",
+      "pattern": "(crontab\\s+-|\\(crontab\\s+-l.*\\)\\s*\\|\\s*crontab|/etc/cron\\.(d|hourly|daily)/)",
+      "regex": true,
+      "weight": 20
+    },
+    {
+      "id": "DE-003",
+      "name": "clear_shell_history",
+      "category": "defense_evasion",
+      "type": "string",
+      "pattern": "(history\\s+-c|unset\\s+HISTFILE|export\\s+HISTSIZE=0|>\\s*~/\\.bash_history)",
+      "regex": true,
+      "weight": 20
+    },
+    {
+      "id": "RW-001",
+      "name": "delete_shadow_copies_backups",
+      "category": "ransomware_behavior",
+      "type": "indicator",
+      "pattern": "delete_backups",
+      "weight": 50
+    },
+    {
+      "id": "RW-002",
+      "name": "ransom_note_and_wallet",
+      "category": "ransomware_behavior",
+      "type": "composite",
+      "match": {
+        "all_of": [
+          "ransom_note_text"
+        ],
+        "any_of": [
+          "btc_address"
+        ]
+      },
+      "weight": 40
+    },
+    {
+      "id": "RW-003",
+      "name": "script_ransomware_behavior",
+      "category": "ransomware_behavior",
+      "type": "composite",
+      "match": {
+        "all_of": [
+          "file_walk",
+          "crypto_api",
+          "rename_ext"
+        ],
+        "any_of": [
+          "ransom_note_text",
+          "btc_address",
+          "delete_backups"
+        ]
+      },
+      "weight": 70
+    },
+    {
+      "id": "RW-004",
+      "name": "encrypt_without_ransom_context",
+      "category": "ransomware_behavior",
+      "type": "composite",
+      "match": {
+        "all_of": [
+          "file_walk",
+          "crypto_api",
+          "rename_ext"
+        ]
+      },
+      "weight": 35
+    },
+    {
+      "id": "MN-001",
+      "name": "stratum_pool_url",
+      "category": "miner",
+      "type": "string",
+      "pattern": "stratum\\+(tcp|ssl)://",
+      "regex": true,
+      "weight": 40
+    },
+    {
+      "id": "MN-002",
+      "name": "xmrig_reference",
+      "category": "miner",
+      "type": "string",
+      "pattern": "(xmrig|minerd|cpuminer|nanominer)",
+      "regex": true,
+      "weight": 30
+    },
+    {
+      "id": "CS-010",
+      "name": "browser_login_data_access",
+      "category": "credential_stealer",
+      "type": "string",
+      "pattern": "(Login Data|key4\\.db|cookies\\.sqlite).*(AppData|\\.mozilla|Chrome|Firefox)",
+      "regex": true,
+      "weight": 35
+    },
+    {
+      "id": "CS-011",
+      "name": "keylogger_hook",
+      "category": "credential_stealer",
+      "type": "string",
+      "pattern": "(pynput\\.keyboard\\.Listener|SetWindowsHookEx|GetAsyncKeyState)",
+      "regex": true,
+      "weight": 35
+    },
+    {
+      "id": "CW-001",
+      "name": "clipboard_crypto_hijacker",
+      "category": "clipboard_hijacker",
+      "type": "composite",
+      "match": {
+        "all_of": [
+          "clipboard_access"
+        ],
+        "any_of": [
+          "btc_address"
+        ]
+      },
+      "weight": 45
+    },
+    {
+      "id": "EX-001",
+      "name": "telegram_bot_exfil",
+      "category": "c2_exfiltration",
+      "type": "string",
+      "pattern": "api\\.telegram\\.org/bot",
+      "regex": true,
+      "weight": 30
+    },
+    {
+      "id": "EX-002",
+      "name": "discord_webhook_exfil",
+      "category": "c2_exfiltration",
+      "type": "string",
+      "pattern": "discord(app)?\\.com/api/webhooks",
+      "regex": true,
+      "weight": 30
+    },
+    {
+      "id": "AV-001",
+      "name": "av_edr_kill_attempt",
+      "category": "defense_evasion",
+      "type": "indicator",
+      "pattern": "av_edr_kill_list",
+      "weight": 35
+    },
+    {
+      "id": "AV-002",
+      "name": "amsi_bypass",
+      "category": "defense_evasion",
+      "type": "string",
+      "pattern": "(amsiInitFailed|AmsiScanBuffer|\\[Ref\\]\\.Assembly\\.GetType\\(.*Amsi)",
+      "regex": true,
+      "weight": 40
+    },
+    {
+      "id": "WP-001",
+      "name": "mass_file_deletion_wiper",
+      "category": "destructive_wiper",
+      "type": "composite",
+      "match": {
+        "all_of": [
+          "file_walk",
+          "mass_delete"
+        ]
+      },
+      "weight": 60
+    },
+    {
+      "id": "PS-010",
+      "name": "registry_run_key_persistence",
+      "category": "persistence",
+      "type": "string",
+      "pattern": "(HKCU\\\\Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Run|reg\\s+add.*\\\\Run)",
+      "regex": true,
+      "weight": 25
+    },
+    {
+      "id": "PS-011",
+      "name": "systemd_service_persistence",
+      "category": "persistence",
+      "type": "string",
+      "pattern": "(/etc/systemd/system/.*\\.service|systemctl\\s+enable\\s+--now)",
+      "regex": true,
+      "weight": 20
+    }
+  ]
+}
